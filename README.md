@@ -31,7 +31,7 @@
 
 ##  Connect With Me
 
-* **GitHub:** [@ajithvs05](https://github.com/ajithvs05)
+* **GitHub:** [ajithvs904@gmail.com]
 
 ---
 
